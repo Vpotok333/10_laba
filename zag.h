@@ -1,0 +1,25 @@
+#ifndef zag_h
+#define zag_h
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#define MAX_RECORDS 1000
+#define MAX_CATEGORIES 1000
+
+typedef struct {
+    char date[11];
+    char category[50];
+    double count;
+} Trat;
+
+typedef struct {
+    char name[50];
+    double limit;
+    double count;
+} Category;
+
+
+void set_limits (Category a[], int num_c);
+void check_limit(Category a[], int num_c);
+
+#endif
