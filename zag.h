@@ -18,6 +18,12 @@ typedef struct {
     double count;
 } Category;
 
+int load(Trat t[]);
+void save(Trat t[], int k);
+
+float sum(Trat a[], int k);
+void get_max_expense(Trat t[], int k);
+void sum_categories(Trat a[], int k, Category b[], int *num_c);
 
 void set_limits (Category a[], int num_c);
 void check_limit(Category a[], int num_c);
