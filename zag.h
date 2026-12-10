@@ -22,4 +22,7 @@ typedef struct {
 void set_limits (Category a[], int num_c);
 void check_limit(Category a[], int num_c);
 
+int add_expense(Trat t[], int *k);
+void print_menu();
+void print_cat(Trat t[], int k, Category a[], int num_c);
 #endif
