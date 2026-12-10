@@ -17,7 +17,7 @@ void get_max_expense(Trat t[], int k) {
             max_i=i;
         }
     }
-    printf("Самая крупная трата %s на категорию %s (%f руб.)\n", t[max_i].date, t[max_i].category, max);
+    printf("Самая крупная трата %s на категорию %s (%0.2f руб.)\n", t[max_i].date, t[max_i].category, max);
 }
 
 void sum_categories(Trat a[], int k, Category b[], int *num_c){

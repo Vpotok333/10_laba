@@ -30,7 +30,7 @@ void save(Trat t[], int k) {
         return;
     }
     for (int i=0;i<k;i++) {
-        fprintf(f, "%s %s %lf\n", t[i].date, t[i].category, t[i].count);
+        fprintf(f, "%s %s %0.2lf\n", t[i].date, t[i].category, t[i].count);
     }
     fclose(f);
     printf("Данные успешно сохранены\n");

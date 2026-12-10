@@ -23,7 +23,7 @@ void check_limit(Category a[], int num_c){
     for(int i=0;i<num_c;i++){
         double f= a[i].limit - a[i].count;
         if (f<0){
-            printf("Предупреждение, превышен лимит по %s на %f \n", a[i].name, -f);
+            printf("Предупреждение, превышен лимит по %s на %0.1f \n", a[i].name, -f);
             war=1;
         }
          else {

@@ -15,3 +15,16 @@
 ![alt text](image/image-3.png)
 
 Функции для суммирования категорий и поиск максимального
+
+
+Работа программы:
+1-3 действие
+![alt text](image/image4.png)
+
+Добавление новой траты:
+
+![alt text](image/image5.png)
+
+Файл изменился:
+
+![alt text](image/image6.png)
